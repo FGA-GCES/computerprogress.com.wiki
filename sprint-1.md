@@ -12,7 +12,7 @@
 
 
 ### João
-| Arividade | Descrição |
+| Atividade | Descrição |
 | -- | -- |
 | Repositório | [api](https://github.com/Computer-Progress/api) |
 | Issue | [#2](https://github.com/Computer-Progress/api/issues/2) |
