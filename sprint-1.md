@@ -52,3 +52,13 @@
 | O que foi feito | Configuração da esteira de CI com os passos baseados no: Jest, eslint, e yarn build |
 | Problemas  | Não tinha conhecimento prévio do Github Actions e o projeto não tinha nenhuma case de teste, bem como nenhum framework destinado aos testes, bem como não tinha instalado o eslint |
 | Solução | Estudar o Github Actions, adicionar o framework para os testes, adicionar o arquivo .eslintrc e colocar todas as regras do zero |
+
+### Gabriel
+| Arividade | Descrição |
+| -- | -- |
+| Repositório | api |
+| Issue | [#3](https://github.com/Computer-Progress/api/issues/3) |
+| Pull Request |  |
+| O que foi feito | Configuração do ambiente para a criação de testes para as rotas da api e estudo para aplicação de testes em python. |
+| Problemas  | Tive problemas em realizar a instalação do ambiente, entender a estrutura de código e importar arquivos para um estrutura de pastas de teste |
+| Solução | Pesquisas acerca de testes em python utilizando rotas do FastAPI |
