@@ -7,7 +7,7 @@ Participantes:
 |Damarcones| |
 |José Aquiles| 160010331|
 |João Matheus| 170013812|
-|Felipe Araújo||
+|Fellipe Araujo| 180063723 |
 |Victor Levi||
 |Gabriel Tiveron||
 
