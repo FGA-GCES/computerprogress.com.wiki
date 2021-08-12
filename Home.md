@@ -8,6 +8,6 @@ Participantes:
 |José Aquiles| 160010331|
 |João Matheus| 170013812|
 |Fellipe Araujo| 180063723 |
-|Victor Levi||
+|Victor Levi|170115208|
 |Gabriel Tiveron|170103471|
 
