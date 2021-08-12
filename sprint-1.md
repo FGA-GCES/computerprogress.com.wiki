@@ -39,7 +39,7 @@
 | Repositório | api |
 | Issue | [#4](https://github.com/Computer-Progress/api/issues/4) |
 | Pull Request |  |
-| O que foi feito | Configuração do ambiente para a criação de testes para o CRUD da api. |
+| O que foi feito | Configuração do ambiente para a criação de testes para o CRUD da api e estudo para aplicação de testes em python. |
 | Problemas  | Tive problemas em subir o ambiente com o docker e depois com as bibliotecas do Python, atrasou em uns dias o início dos trabalhos.|
 | Solução | Desinstalar e instalar novamente o Docker e o Compose, e atualizar as bibliotecas do Python. |
 
