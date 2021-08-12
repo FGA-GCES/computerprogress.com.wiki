@@ -27,7 +27,18 @@
 |--|--|
 |Repositório| [computerprogress.com](https://github.com/FGA-GCES/computerprogress.com) |
 | Issue | [#27](https://github.com/Computer-Progress/computerprogress.com/issues/27) |
-| Pull Request|  |
+| Pull Request| |
 |O que foi feito| Configuração do projeto para realização de testes e a realização de testes para alguns componentes |
 |Problema| Tive problemas na configuração do ambiente (backend). Demorei alguns dias para conseguir rodar o back, e depois de ter conseguido, optei por realizar uma issue a respeito de testes de rotas. Porém, obtive novos obstáculos, me deparei com erros de caminho relativo e importações em python, o que me custou alguns dias para tentar consertar os erros, mas não tive sucesso. |
 |Solução| Como estava faltando apenas 2 dias para a finalização da Sprint 1, optei por trocar de issue (realizar uma do frontend), pois possuo mais experiência. Decidi fazer isso para conseguir fazer/entregar algo antes da finalização da Sprint 1. |
+
+
+### Damarcones
+| Arividade | Descrição |
+| -- | -- |
+| Repositório | api |
+| Issue | [#4](https://github.com/Computer-Progress/api/issues/4) |
+| Pull Request |  |
+| O que foi feito | Criação de testes para o CRUD da api. |
+| Problemas  | Tive problemas em subir o ambiente com o docker e depois com as bibliotecas do Python, atrasou em uns dias o início dos trabalhos.|
+| Solução | Desinstalar e instalar novamente o Docker e o Compose, e atualizar as bibliotecas do Python. |
