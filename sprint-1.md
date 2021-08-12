@@ -17,9 +17,9 @@
 | Repositório | [api](https://github.com/Computer-Progress/api) |
 | Issue | [#2](https://github.com/Computer-Progress/api/issues/2) |
 | Pull Request | [#8](https://github.com/Computer-Progress/api/pull/8) |
-| O que foi feito | Configuração, utilizando o GitHub Actions, de workflows CI/CD para os PRs e commits para a branch main. Foram criados os workflows de Build, Test e Style. E adicionados emblemas no README.md para reportar o estado de cada um. |
+| O que foi feito | Configuração, utilizando o *GitHub Actions*, de *workflows* *CI/CD* para os *PRs* e *commits* para a *branch* *main*. Foram criados os workflows de *Build*, *Test* e *Style*. E adicionados emblemas no *README.md* para reportar o estado de cada um. |
 | Problemas  | No início, enfrentei alguns problemas por não conhecer a tecnologia utilizada no backend (o FastApi). Após algumas pesquisas, os problemas foram solucionados. |
-| Solução | Fazer um script para o GitHub Actions ler e executar os comandos solicitados |
+| Solução | Escrever os arquivos de configuração e execução do *GitHub Actions*. |
 
 
 ### Fellipe Araujo
