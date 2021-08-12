@@ -14,10 +14,10 @@
 ### João
 | Arividade | Descrição |
 | -- | -- |
-| Repositório | api |
-| Issue | #2 (https://github.com/Computer-Progress/api/issues/2) |
-| Pull Request |  |
-| O que foi feito | Configuração do workflow do CI/CD para os PRs e commits na main utilizando o GitHub Actions |
+| Repositório | [api](https://github.com/Computer-Progress/api) |
+| Issue | [#2](https://github.com/Computer-Progress/api/issues/2) |
+| Pull Request | [#8](https://github.com/Computer-Progress/api/pull/8) |
+| O que foi feito | Configuração, utilizando o GitHub Actions, de workflows CI/CD para os PRs e commits para a branch main. |
 | Problemas  | No início, enfrentei alguns problemas por não conhecer a tecnologia utilizada no backend (o FastApi). Após algumas pesquisas, os problemas foram solucionados. |
 | Solução | Fazer um script para o GitHub Actions ler e executar os comandos solicitados |
 
