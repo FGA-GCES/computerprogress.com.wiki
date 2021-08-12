@@ -42,3 +42,13 @@
 | O que foi feito | Configuração do ambiente para a criação de testes para o CRUD da api. |
 | Problemas  | Tive problemas em subir o ambiente com o docker e depois com as bibliotecas do Python, atrasou em uns dias o início dos trabalhos.|
 | Solução | Desinstalar e instalar novamente o Docker e o Compose, e atualizar as bibliotecas do Python. |
+
+### Victor Levi Peixoto
+| Arividade | Descrição |
+| -- | -- |
+| Repositório | [computerprogress.com](https://github.com/FGA-GCES/computerprogress.com) |
+| Issue | [#30](https://github.com/Computer-Progress/computerprogress.com/issues/30) |
+| Pull Request | [#32](https://github.com/Computer-Progress/computerprogress.com/pull/32) |
+| O que foi feito | Configuração da esteira de CI com os passos baseados no: Jest, eslint, e yarn build |
+| Problemas  | Não tinha conhecimento prévio do Github Actions e o projeto não tinha nenhuma case de teste, bem como nenhum framework destinado aos testes, bem como não tinha instalado o eslint |
+| Solução | Estudar o Github Actions, adicionar o framework para os testes, adicionar o arquivo .eslintrc e colocar todas as regras do zero |
