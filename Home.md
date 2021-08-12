@@ -1,1 +1,1 @@
-Welcome to the computerprogress.com wiki!
+documentação do projeto [computer progress](https://github.com/Computer-Progress/computerprogress.com) e sua [API](https://github.com/Computer-Progress/api) que será desenvolvido durante o semestre 1/2021 na disciplina de Gerência de Configuração e Evolução de Software pela Faculdade do Gama da Universidade de Brasília.
