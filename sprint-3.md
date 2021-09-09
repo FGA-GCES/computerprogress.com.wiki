@@ -23,3 +23,14 @@
 |O que foi feito| Uma pesquisa para identificar as possiveis causas do erro e tentativa de implementação das soluções |
 |Problema| Mudança de issue por falta de habilidades para cumprir a necessidade|
 |Solução| Troca de issue para tentar recuperar o tempo perdido|
+
+### Fellipe Araujo
+
+| Atividade | Descrição |
+| --------- | --------- |
+| Repositório | [computerprogress.com](https://github.com/Computer-Progress/computerprogress.com) |
+| Issue | [#51](https://github.com/Computer-Progress/computerprogress.com/issues/51) e [#43](https://github.com/Computer-Progress/computerprogress.com/issues/43) |
+| Pull Request| <ul><li>[#53](https://github.com/Computer-Progress/computerprogress.com/pull/53) - este Pull Request é referente a issue [#51](https://github.com/Computer-Progress/computerprogress.com/issues/51)</li><li>[#56](https://github.com/Computer-Progress/computerprogress.com/pull/56) - este Pull Request é referente a issue [#43](https://github.com/Computer-Progress/computerprogress.com/issues/43)</li></ul> |
+| O que foi feito | <ul><li>No PR [#53](https://github.com/Computer-Progress/computerprogress.com/pull/53) foi corrigido a posição do footer, pois ao diminuir o zoom da página, o footer nem sempre ficava no fim da página.</li><li>No PR [#56](https://github.com/Computer-Progress/computerprogress.com/pull/56) foi alterada a extensão de todos os arquivos necessários de *.js* para *.jsx*.</li></ul> |
+| Problemas | Para o PR [#53](https://github.com/Computer-Progress/computerprogress.com/pull/53), encontrei um problema que, após as minhas correções para essa determinada issue, o bug do footer só foi corrido para o ambiente de desenvolvimento, para o ambiente de produção, o bug ainda permanecia. |
+| Soluções | Para o PR [#53](https://github.com/Computer-Progress/computerprogress.com/pull/53), visto que o projeto utiliza o Next.js, o processo da geração de páginas estáticas ocorre de forma extremamente rápida, não dando tempo para o carregamento de determinadas estilizações. A solução foi adicionar um estilo global para o identificador *__next* para que, assim, sejam carregadas todas as estilizações antes da geração das páginas estáticas. |
