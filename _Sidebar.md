@@ -1,3 +1,4 @@
 - 2021/1
   - [sprint 1](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-1)
   - [sprint 2](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-2)
+  - [sprint 3](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-3)
