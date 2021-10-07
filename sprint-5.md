@@ -19,3 +19,12 @@
 | Issue | [#3](https://github.com/Computer-Progress/api/issues/3) |
 | Pull Request| [#13](https://github.com/Computer-Progress/api/pull/13) |
 |O que foi feito| Foi aplicado a folha de estilo flake8 ao trabalho desenvolvido além de ser criado um novo arquivo para comportar as constantes que eram utilizadas para os testes, que ocupavam espaços consideráveis dos arquivos e não são tão significativos para ocupar o espaço útil dos testes. |
+
+### João
+
+|Atividade|Descrição|
+|--|--|
+| Repositório | [computerprogress.com](https://github.com/Computer-Progress/computerprogress.com) |
+| Issue | - |
+| Pull Request | - |
+| O que foi feito | No componente *Header*, as funções foram organizadas, alguns nomes de funções e variáveis foram refatorados, o *useEffect* foi componentizado e, para diminuir a complexidade do componente, os operadores ternários encadeados foram desencadeados. Além disso, no componente *MyButton*, o nome do componente foi alterado (*ButtonComponent*) e a duplicação do componente *Button* foi corrigida. |
