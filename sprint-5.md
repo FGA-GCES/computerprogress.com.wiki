@@ -10,3 +10,12 @@
 | Issue | [#52](https://github.com/Computer-Progress/computerprogress.com/issues/52) |
 | Pull Request| [#60](https://github.com/Computer-Progress/computerprogress.com/pull/60) |
 |O que foi feito| Foi criado um arquivo styles.js para remover alguns atributos html que se repetem e ser possível modificar vários desses atributos de forma fácil |
+
+### Gabriel Tiveron
+
+|Atividade|Descrição|
+|--|--|
+|Repositório| api |
+| Issue | [#3](https://github.com/Computer-Progress/api/issues/3) |
+| Pull Request| [#13](https://github.com/Computer-Progress/api/pull/13) |
+|O que foi feito| Foi aplicado a folha de estilo flake8 ao trabalho desenvolvido além de ser criado um novo arquivo para comportar as constantes que eram utilizadas para os testes, que ocupavam espaços consideráveis dos arquivos e não são tão significativos para ocupar o espaço útil dos testes. |
