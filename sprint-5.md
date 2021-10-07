@@ -28,3 +28,12 @@
 | Issue | - |
 | Pull Request | - |
 | O que foi feito | No componente *Header*, as funções foram organizadas, alguns nomes de funções e variáveis foram refatorados, o *useEffect* foi componentizado e, para diminuir a complexidade do componente, os operadores ternários encadeados foram desencadeados. Além disso, no componente *MyButton*, o nome do componente foi alterado (*ButtonComponent*) e a duplicação do componente *Button* foi corrigida. |
+
+### Fellipe Araujo
+
+|Atividade|Descrição|
+|--|--|
+| Repositório | [computerprogress.com](https://github.com/Computer-Progress/computerprogress.com) |
+| Issue | - |
+| Pull Request | [#64](https://github.com/Computer-Progress/computerprogress.com/pull/64) |
+| O que foi feito | <ul><li>No componente Table e TableOption foi adicionado um objeto ao parâmetro da função ao invés de todos os atributos, pois ambos componentes possuíam mais de 10 atributos sendo passados como parâmetros.</li><li>Foi separada em diferentes funções as chamadas api's do componente ModelInformation, pois somente uma função estava sendo responsável por fazer várias chamadas api de diferentes tipos de dados.</li><li>Foi removida algumas importações que não estavam sendo utilizadas.</li></ul> | 
