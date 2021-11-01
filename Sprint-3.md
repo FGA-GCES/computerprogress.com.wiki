@@ -1,8 +1,6 @@
-# Sprint 3
+# Participantes
 
-## Participantes
-
-### José Aquiles + Gabriel Tiveron
+## José Aquiles + Gabriel Tiveron
 
 |Atividade|Descrição|
 |--|--|
@@ -13,7 +11,7 @@
 |Problema| diferente do django o fastAPI não tem uma solução pronta para criar um banco de dados especificos para testes|
 |Solução| Foi criado esse banco de dados de teste com auxílio da documentação do fastAPI e de algumas discussões na internet e ao aprender como funciona as fixtures do pytest|
 
-### Damarcones
+## Damarcones
 
 |Atividade|Descrição|
 |--|--|
@@ -24,7 +22,7 @@
 |Problema| Mudança de issue por falta de habilidades para cumprir a necessidade|
 |Solução| Troca de issue para tentar recuperar o tempo perdido|
 
-### Fellipe Araujo
+## Fellipe Araujo
 
 | Atividade | Descrição |
 | --------- | --------- |
@@ -35,7 +33,7 @@
 | Problemas | Para o PR [#53](https://github.com/Computer-Progress/computerprogress.com/pull/53), encontrei um problema que, após as minhas correções para essa determinada issue, o bug do footer só foi corrido para o ambiente de desenvolvimento, para o ambiente de produção, o bug ainda permanecia. |
 | Soluções | Para o PR [#53](https://github.com/Computer-Progress/computerprogress.com/pull/53), visto que o projeto utiliza o Next.js, o processo da geração de páginas estáticas ocorre de forma extremamente rápida, não dando tempo para o carregamento de determinadas estilizações. A solução foi adicionar um estilo global para o identificador *__next* para que, assim, sejam carregadas todas as estilizações antes da geração das páginas estáticas. |
 
-### João
+## João
 | Atividade | Descrição |
 | -- | -- |
 | Repositório | [api](https://github.com/Computer-Progress/api) |
