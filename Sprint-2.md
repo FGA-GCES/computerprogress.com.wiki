@@ -1,6 +1,5 @@
-# Sprint 2
-## Participantes
-### José Aquiles
+# Participantes
+## José Aquiles
 |Atividade|Descrição|
 |--|--|
 |Repositório| Computer progress |
@@ -10,7 +9,7 @@
 |Problema| O frontend não possui Dockerfile nem arquivo de docker-compose, pra execultar o ambiente é necessário instalar as dependencias manualmente. |
 |Solução| uso do docker para alinhar a versão do nodeJS com quem tiver trabalhando encima do frontend.|
 
-### José Aquiles + Gabriel Tiveron
+## José Aquiles + Gabriel Tiveron
 |Atividade|Descrição|
 |--|--|
 |Repositório| Api |
@@ -29,7 +28,7 @@
 |Problema| descobrir se as rotas estão retornando 200 e impedir regressão durante o desenvolvimento|
 |Solução| realizar testes unitários automatizados|
 
-### Fellipe Araujo
+## Fellipe Araujo
 |Atividade|Descrição|
 |--|--|
 |Repositório| [computerprogress.com](https://github.com/Computer-Progress/computerprogress.com) |
@@ -39,7 +38,7 @@
 |Problema| <ul><li> Para o PR [#39](https://github.com/Computer-Progress/computerprogress.com/pull/39), obtive problema para entender o funcionamento da biblioteca Material UI, muitos dos atributos dos componentes dessa biblioteca são md, ml, mt, etc, os quais não possuem nomes muito significativos. Também encontrei dificuldade para trabalhar com a estilização do gráfico e criar estilos condicionais para dispositivos maiores (Laptops) e menores (Tablet e Mobile). </li><li> Para o PR [#33](https://github.com/Computer-Progress/computerprogress.com/pull/33), obtive problemas com testes em arquivos que possuíam outros arquivos svg. Por padrão, o jest não consegue realizar a leitura de arquivos svg. </li></ul> |
 |Solução| <ul><li> Para o PR [#39](https://github.com/Computer-Progress/computerprogress.com/pull/39) foi gasto certo tempo para estudo da documentação, a qual era grande e robusta, para entender o que significava cada um dos atributos dos componentes e realizar as devidas correções nos estilos. </li><li> Para o PR [#33](https://github.com/Computer-Progress/computerprogress.com/pull/33) foi necessário realizar uma configuração extra para que o jest passasse a interpretar arquivos svg. </li></ul> |
 
-### João
+## João
 | Atividade | Descrição |
 | -- | -- |
 | Repositório | [api](https://github.com/Computer-Progress/api) |
