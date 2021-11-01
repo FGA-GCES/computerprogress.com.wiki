@@ -2,7 +2,7 @@
 ## José Aquiles
 |Atividade|Descrição|
 |--|--|
-|Repositório| Api |
+|Repositório| [api](https://github.com/Computer-Progress/api) |
 | Issue | [#6](https://github.com/Computer-Progress/api/issues/6) |
 | Pull Request| [#7](https://github.com/Computer-Progress/api/pull/7) |
 |O que foi feito| Foi seguido as diretivas de comunidade do github que faltavam no repositório como código de conduta, templates de issue e pull request e o guia de .|
@@ -32,7 +32,7 @@
 ## Damarcones
 | Atividade | Descrição |
 | -- | -- |
-| Repositório | api |
+| Repositório | [api](https://github.com/Computer-Progress/api) |
 | Issue | [#4](https://github.com/Computer-Progress/api/issues/4) |
 | Pull Request |  |
 | O que foi feito | Configuração do ambiente para a criação de testes para o CRUD da api e estudo para aplicação de testes em python. |
@@ -52,7 +52,7 @@
 ## Gabriel
 | Atividade | Descrição |
 | -- | -- |
-| Repositório | api |
+| Repositório | [api](https://github.com/Computer-Progress/api) |
 | Issue | [#3](https://github.com/Computer-Progress/api/issues/3) |
 | Pull Request |  |
 | O que foi feito | Configuração do ambiente para a criação de testes para as rotas da api e estudo para aplicação de testes em python. |
