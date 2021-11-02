@@ -5,3 +5,4 @@
   - [Sprint 4](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-4)
   - [Sprint 5](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-5)
   - [Sprint 6](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-6)
+  - [Sprint 7](https://github.com/FGA-GCES/computerprogress.com/wiki/sprint-7)
